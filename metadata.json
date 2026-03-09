@@ -1,0 +1,5 @@
+{
+  "name": "宝宝疫苗管家 (Baby Vax Tracker)",
+  "description": "记录和管理宝宝在香港和内地的疫苗接种情况，支持区分免费、自费及五联疫苗。",
+  "requestFramePermissions": []
+}
